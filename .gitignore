@@ -1,0 +1,30 @@
+
+# Entorno virtual de Python
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Credenciales y variables de entorno
+.env
+.env.*
+
+# Archivos temporales de Jupyter
+.ipynb_checkpoints/
+
+# Datasets originales y procesados
+data/raw/
+data/processed/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+
+# Archivos Power BI con datos importados
+*.pbix
+
+# Archivos temporales de Power BI
+*.pbi
+*.pbix.tmp
